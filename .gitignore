@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+#  my read me file
+Readme
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS/IDE crap
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Builds
+dist/
+build/
+
+# Optional:
+.env.local
+.env.*.local
+
+
+createAdmin.js
+.vercel
